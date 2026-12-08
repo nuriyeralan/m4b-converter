@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "m4b-converter"
+version = "0.1.0"
+description = "Convert M4B audiobooks into chapter MP3s with FFmpeg"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+m4b-to-mp3 = "m4b_converter:main"
+
+[tool.setuptools]
+py-modules = ["m4b_converter"]
